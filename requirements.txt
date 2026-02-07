@@ -1,0 +1,22 @@
+# Requirements for Semantic Code Analyzer
+
+# Core
+openai>=1.0.0
+requests>=2.31.0
+
+# Frontend
+streamlit>=1.30.0
+streamlit-agraph>=0.0.45
+
+# Graph visualization
+networkx>=3.2
+plotly>=5.18.0
+pyvis>=0.3.2
+
+# Code analysis
+tree-sitter>=0.20.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+rich>=13.7.0
